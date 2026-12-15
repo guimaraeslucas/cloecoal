@@ -1,6 +1,7 @@
 # Cloecoal font
 
 **Cloecoal** is an original TrueType UI typeface inspired by classic **Charcoal** and **Chicago**, designed to recreate the crisp, legible aesthetic of Mac OS 8 and Mac OS 9.
+Just like **ZacOS** itself, the name **Cloecoal** continues the canine naming tradition of the project—named after my dog, **Cloe** (a Chihuahua), blended with *Charcoal*.
 
 ## Purpose
 I created Cloecoal primarily for use in **[ZacOS 9](https://github.com/chromasystemprofessional/Zac-OS-9)** and **[Netzac Navigator](https://github.com/guimaraeslucas/netzac)**, providing authentic retro interface typography with clean small-point rendering and full support for diacritics (such as Portuguese accented characters).
