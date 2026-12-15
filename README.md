@@ -12,4 +12,4 @@ I created Cloecoal primarily for use in **[ZacOS 9](https://github.com/chromasys
 * **Freely Editable:** Built to be easily modified, extended, or customized for other retro computing and desktop environment projects using the online builder from [Glyphr studio](https://github.com/glyphr-studio)
 
 ## License
-Licensed under the **Mozilla Public License 2.0 (MPL 2.0)**. You are free to use, modify, and redistribute the font files in personal, open-source, or commercial projects.
+Licensed under the **SIL OPEN FONT LICENSE Version 1.1**. You are free to use, modify, and redistribute the font files in personal, open-source, or commercial projects.
